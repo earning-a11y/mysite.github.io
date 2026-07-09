@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমার প্রথম ফ্রি ওয়েবসাইট</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            backdrop-filter: blur(10px);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #ffde59;
+        }
+        .container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            animation: fadeIn 2s ease-in;
+        }
+        p {
+            font-size: 1.4rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+        .btn {
+            background-color: #ffde59;
+            color: #1e3c72;
+            padding: 12px 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: white;
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: rgba(0, 0, 0, 0.3);
+            padding: 15px;
+            font-size: 0.9rem;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#">হোম</a>
+            <a href="#">আমার সম্পর্কে</a>
+            <a href="#">যোগাযোগ</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>স্বাগতম আমার প্রথম ওয়েবসাইটে!</h1>
+        <p>গিটহাব পেজেস ব্যবহার করে কোনো সফটওয়্যার ছাড়াই আমি এই চমৎকার ওয়েবসাইটটি লাইভ করতে যাচ্ছি। এটি সম্পূর্ণ ফ্রি!</p>
+        <a href="#" class="btn">আমার সাথে যোগাযোগ করুন</a>
+    </div>
+
+    <footer>
+        <p>© ২০২৬ | সর্বস্বত্ব সংরক্ষিত</p>
+    </footer>
+
+</body>
+</html>
